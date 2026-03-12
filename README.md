@@ -1,4 +1,4 @@
-# FSD.
+# sql
 #mysqlDB
 
 CREATE DATABASE assignment_system;
